@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: spring-hospital-management-system
+
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/socialmediaupdated
+    username: postgres
+    password: root
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: none
+
+
+  jackson:
+    mapper:
+      accept-case-insensitive-enums: true
+  servlet:
+    multipart:
+      max-file-size: 1000000000000
+
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yml
+
